@@ -78,7 +78,7 @@ The installer chooses for you. You can change it at any time in the game, under 
 
 ## New in version 0.1.2
 
-- Axes and 120 other attacks do damage again, and every weapon has its swing sound.
+- Axes and many attacks of other weapons, 120 in all, do damage again, and every weapon has its swing sound.
 - Press forward and light attack close to an enemy to push it back and break its stance.
 - Character creation shows every choice as soon as you highlight it, and you can hear the voices. Nothing is kept until you select it.
 - Hair and beards fit under every piece of headgear.
