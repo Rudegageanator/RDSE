@@ -8,7 +8,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.1, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.2, beta.</sub>
 
 </div>
 
@@ -75,6 +75,13 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.2
+
+- Axes and 120 other attacks do damage again, and every weapon has its swing sound.
+- Press forward and light attack close to an enemy to push it back and break its stance.
+- Character creation shows every choice as soon as you highlight it, and you can hear the voices. Nothing is kept until you select it.
+- Hair and beards fit under every piece of headgear.
 
 ## New in version 0.1.1
 
