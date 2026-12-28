@@ -1,0 +1,27 @@
+name: Something is wrong
+description: Tell us what went wrong in the launcher or the game
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "The quickest way is **Report a bug** in the launcher: it adds the log for you. Please never post game files, links to them or your account details here."
+  - type: input
+    id: version
+    attributes: { label: Version, placeholder: "0.1.0" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "Where in the game were you, and what did you do just before?" }
+    validations: { required: true }
+  - type: input
+    id: pc
+    attributes: { label: Your PC, placeholder: "Graphics card, processor, memory" }
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Before you send it
+      options:
+        - label: I use my own legitimate copy of the game
+          required: true
+        - label: There are no game files or links to them in this report
+          required: true

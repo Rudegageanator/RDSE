@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Set-up guide
+    url: https://rudeengines.app/setup.html
+    about: What you need and the six steps
+  - name: Questions
+    url: https://rudeengines.app/questions.html
+    about: Short answers

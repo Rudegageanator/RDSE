@@ -1,0 +1,182 @@
+<div align="center">
+
+<img src="assets/banner.svg" width="100%" alt="RDSE Launcher. Your copy. Our engine. Your PC.">
+
+<a href="../../releases/latest/download/RDSE-Full-Installer.zip"><img src="assets/btn-download.svg" height="72" alt="Download the full installer"></a>
+<a href="#set-up-in-six-steps"><img src="assets/btn-setup.svg" height="72" alt="Set-up in six steps"></a>
+<a href="https://rudeengines.app"><img src="assets/btn-site.svg" height="72" alt="Website: rudeengines.app"></a>
+
+**Play your own copy of Demon's Souls on your PC.**<br>
+RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
+<sub>Free. A fan project by Rude Engines. Version 0.1.0, beta.</sub>
+
+</div>
+
+> [!IMPORTANT]
+> **We do not give out any game software.** There are no games, no game files and no links to them in this download, on this page or in the launcher. You need your own legitimate copy of the game. **Piracy is wrong**, and we do not support it.
+
+## How it works
+
+<div align="center"><img src="assets/how.svg" width="100%" alt="Your own copy goes into RDSE on your PC, RDSE builds the game, you play"></div>
+
+Without your own game files, RDSE is an empty engine. Everything is made on your PC and stays there. Your game files are never sent to us.
+
+## What you get
+
+<div align="center">
+<img src="assets/card-build.svg" width="266" alt="Built on your PC: your own game files become maps, characters and sound">
+<img src="assets/card-online.svg" width="266" alt="Play with others: co-op, invasions, duels, messages, bloodstains and trading">
+<img src="assets/card-lang.svg" width="266" alt="21 more languages: text in 22 languages, voices in 8">
+<img src="assets/card-speed.svg" width="266" alt="For weak and strong PCs: five quality levels">
+<img src="assets/card-keys.svg" width="266" alt="Your keys, your pad: keyboard, mouse, Xbox or PlayStation controller">
+<img src="assets/card-safe.svg" width="266" alt="No game files inside: you bring your own legitimate copy">
+</div>
+
+## The full installer
+
+Everything of ours in one download: the launcher, the engine and the tools that read your game. It shows how far it is, and you can put it beside the clock while it works.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/installer-options.png" alt="The installer picks a picture quality for your graphics card"></td>
+<td width="50%"><img src="assets/installer-work.png" alt="The installer at work, with progress, step and time left"></td>
+</tr>
+</table>
+
+## Set-up in six steps
+
+1. **[Download the full installer](../../releases/latest/download/RDSE-Full-Installer.zip)** and unpack the whole ZIP. Windows may say that it does not know the program: choose *More info*, then *Run anyway*.
+2. **Create your account.** Pick a username and a password, scan the code with an authenticator app and keep the eight recovery codes.
+3. **Choose your game folder.** The installer checks it and changes nothing in it.
+4. **Choose where to install.** It shows how much space each drive has left and picks a picture quality for your graphics card.
+5. **Wait for the build.** Your PC makes the maps, characters and sounds. That took 13 minutes on our 8-core PC and can take an hour or more on an older one.
+6. **Press Play.** The first start prepares the graphics once. After that it starts quickly.
+
+## What you need
+
+| | |
+|:--|:--|
+| **Windows** | 10 or 11 |
+| **Graphics card** | DirectX 12, NVIDIA or AMD |
+| **Free space** | 100 GB for the first build, about 60 GB afterwards |
+| **Your game** | The readable files of your own PS5 copy: European, American or Japanese edition |
+| **Phone** | An authenticator app for your account |
+
+### Which quality fits your card
+
+The installer chooses for you. You can change it at any time in the game, under *Settings > Graphics > Quality Preset*.
+
+| Quality | Graphics memory | What it does |
+|:--|:--|:--|
+| **Highest** | 12 GB | Everything on, with ray tracing |
+| **High** | 8 GB | Lighter shadows and textures |
+| **Medium** | 6 GB | Lighter effects as well |
+| **Low** | 4 GB | No ray tracing, drawn smaller and sharpened with AMD FSR |
+| **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
+
+<div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.0
+
+<details>
+<summary><b>Online</b>: co-op, invasions, duels, messages, bloodstains, trading</summary>
+<br>
+
+- Lay your soul sign or touch another one, and bring down a demon together.
+- Invade as a black phantom, or lay a red sign for a duel.
+- Leave messages, with the original's sentences or in your own words. Strict rules: no racism, no antisemitism, no hate, no threats, no insults.
+- Watch the last moments of others in their bloodstains, and see their ghosts walk by.
+- Trade up to five different things with a player beside you.
+
+</details>
+
+<details>
+<summary><b>Launcher</b>: server chat, friends and private chats</summary>
+<br>
+
+- Server Social is one room for everybody who is signed in.
+- Click a name to see the character that player is playing.
+- Add friends, see who is online and write to them alone.
+- Report any message and block any player.
+
+</details>
+
+<details>
+<summary><b>Menus and languages</b>: your own keys, one graphics page, 21 more languages</summary>
+<br>
+
+- Every action can have two keys of your own, and the button pictures follow your choice.
+- All graphics settings are on one page, with a Quality Preset at the top.
+- Choose your language for text and for voices. The words and voices come out of your own copy.
+
+</details>
+
+<details>
+<summary><b>Security</b>: anti-cheat</summary>
+<br>
+
+- Everybody's game watches everybody else, the host too.
+- Whoever takes hits without losing life, flies or jumps around the world is reported, and the session ends.
+
+</details>
+
+The full patch notes are on the [releases page](../../releases) and in the launcher.
+
+## What is in the download
+
+| In it | Never in it |
+|:--|:--|
+| The launcher | The game or its program |
+| Our engine, built on Unreal Engine 5.7 | Maps, characters or textures |
+| Our tools that read your files | Music, voices, sounds or films |
+| Our own menus and settings | Keys, or links to any of these |
+
+Our tools do not decrypt anything and hold no keys. They only read files that are already readable.
+
+## Questions
+
+<details>
+<summary><b>Where do I get the game files?</b></summary>
+<br>
+
+From your own legitimate copy. We cannot send you game files and we cannot tell you where to get them. Please do not ask for them here.
+
+</details>
+
+<details>
+<summary><b>The game is too slow. What can I do?</b></summary>
+<br>
+
+Choose a lower Quality Preset, turn on AMD FSR, or turn ray tracing off. All three are in the game under *Settings > Graphics*.
+
+</details>
+
+<details>
+<summary><b>The screen stays black, or a file is missing.</b></summary>
+<br>
+
+For a black screen, open the cog in the launcher and choose *Reset game settings*. Your characters stay. For a missing file, press *Rebuild*: it makes only what is missing.
+
+</details>
+
+<details>
+<summary><b>Is the source code here?</b></summary>
+<br>
+
+No. This page is for the installer, its notes and your reports.
+
+</details>
+
+## Something is wrong?
+
+The quickest way is *Report a bug* in the launcher, because it adds the game log and the crash details. You can also [open an issue](../../issues/new/choose) here.
+
+---
+
+<div align="center">
+<a href="https://rudeengines.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rude-engines-dark.png"><img src="assets/rude-engines-light.png" width="230" alt="Rude Engines"></picture></a>
+
+<br>
+
+<sub>© 2026 Rude Engines, a fan project. Demon's Souls and PlayStation are trademarks of Sony Interactive Entertainment. Unreal and Unreal Engine are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. We are not connected to or approved by Sony, Bluepoint Games, FromSoftware or Epic Games.</sub>
+</div>
