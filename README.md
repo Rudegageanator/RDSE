@@ -8,7 +8,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.0, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.1, beta.</sub>
 
 </div>
 
@@ -75,6 +75,12 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.1
+
+- The Phalanx looks as it should: dark, wet bodies, clear shields, and a crown that glows green. There are fewer little ones on it, too.
+- With Volumetric Fog switched off there is no fog inside any more, and only a faint one outside.
+- Bodies that belong to an event lie there only when it has happened.
 
 ## New in version 0.1.0
 
