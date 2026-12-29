@@ -8,7 +8,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.3, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.4, beta.</sub>
 
 </div>
 
@@ -75,6 +75,12 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.4
+
+- More frames on every quality level: 15 to 20 % on High, 7 to 9 % on Medium, about 5 % on Low and 3 to 8 % on Highest.
+- Less work for the processor: broken pieces come to rest, and still doors and far, tiny things cost no shadow time.
+- Seven items on hanging prisoners in 3-1 can be reached.
 
 ## New in version 0.1.3
 
