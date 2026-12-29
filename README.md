@@ -33,6 +33,10 @@ Without your own game files, RDSE is an empty engine. Everything is made on your
 <img src="assets/card-safe.svg" width="266" alt="No game files inside: you bring your own legitimate copy">
 </div>
 
+## Source code
+
+You can read the code of the game, the launcher and the converter in the [source](source) folder. It holds only our own code, no game files.
+
 ## The full installer
 
 Everything of ours in one download: the launcher, the engine and the tools that read your game. It shows how far it is, and you can put it beside the clock while it works.
