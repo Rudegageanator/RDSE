@@ -5,6 +5,7 @@
 <a href="../../releases/latest/download/RDSE-Full-Installer.zip"><img src="assets/btn-download.svg" height="72" alt="Download the full installer"></a>
 <a href="#set-up-in-six-steps"><img src="assets/btn-setup.svg" height="72" alt="Set-up in six steps"></a>
 <a href="https://rudeengines.app"><img src="assets/btn-site.svg" height="72" alt="Website: rudeengines.app"></a>
+<a href="https://discord.gg/g7vnD5nKKJ"><img src="assets/btn-discord.svg" height="72" alt="Join our Discord server"></a>
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
