@@ -8,7 +8,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.5, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.6, beta.</sub>
 
 </div>
 
@@ -75,6 +75,15 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.6
+
+- The Tower Knight in 1-2 is rebuilt: soft wisps out of his wounded ankles, blue energy drawn into his spear, wisps out of the floor at his shield slams, and stones, sparks and dust wherever he strikes the ground.
+- You hit the real legs, bodies and shields of 15 huge enemies instead of a round pillar.
+- The spells of the Mind Flayers in 3-1 are rebuilt, with lightning, green light and fine blue flames.
+- The far view and the waterfalls of 1-2 are repaired.
+- In 2-1 both miners throw boulders, and the big invisible wall in the first hall is gone.
+- Arrows, bolts, boulders and the shots of bosses can be heard.
 
 ## New in version 0.1.5
 
