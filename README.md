@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.6.2, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.6.3, beta.</sub>
 
 </div>
 
@@ -51,7 +51,7 @@ Everything of ours in one download: the launcher, the engine and the tools that 
 ## Set-up in six steps
 
 1. **[Download the full installer](../../releases/latest/download/RDSE-Full-Installer.zip)** and unpack the whole ZIP. Windows may say that it does not know the program: choose *More info*, then *Run anyway*.
-2. **Create your account.** Pick a username and a password, scan the code with an authenticator app and keep the eight recovery codes.
+2. **Create an account, or play without one.** Without an account you can play the version you installed, but there are no updates, no chat and no online play. For an account, pick a username and a password, scan the code with an authenticator app and keep the eight recovery codes.
 3. **Choose your game folder.** The installer checks it and changes nothing in it.
 4. **Choose where to install.** It shows how much space each drive has left and picks a picture quality for your graphics card.
 5. **Wait for the build.** Your PC makes the maps, characters and sounds. That took 13 minutes on our 8-core PC and can take an hour or more on an older one.
@@ -65,7 +65,7 @@ Everything of ours in one download: the launcher, the engine and the tools that 
 | **Graphics card** | DirectX 12, NVIDIA or AMD |
 | **Free space** | 100 GB for the first build, about 60 GB afterwards |
 | **Your game** | The readable files of your own PS5 copy: European, American or Japanese edition |
-| **Phone** | An authenticator app for your account |
+| **Phone** | An authenticator app, only if you want an account |
 
 ### Which quality fits your card
 
@@ -80,6 +80,11 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.6.3
+
+- You can play without an account: choose *Play without an account* when you install, or just press Play in the launcher.
+- Without an account there are no updates, no chat and no online play. You can sign in at any time.
 
 ## New in version 0.1.6.2
 
