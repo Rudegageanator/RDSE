@@ -8,7 +8,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.4, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.5, beta.</sub>
 
 </div>
 
@@ -75,6 +75,12 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.5
+
+- The short stutter every five seconds is gone, in every world.
+- The clean-up of memory waits for a quiet moment instead of coming in the middle of a fight.
+- More frames for weak PCs: 12 to 20 % on Low, 2 to 14 % on Very Low. How the game plays is the same on every quality level.
 
 ## New in version 0.1.4
 
