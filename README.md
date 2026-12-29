@@ -8,7 +8,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.2, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.3, beta.</sub>
 
 </div>
 
@@ -75,6 +75,14 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.3
+
+- Fire no longer does double damage, your fire defence counts, and a roll takes you through fireballs and arrows.
+- Fire spells have smooth flames and a proper trail.
+- No more bright specks in fog and in beams of light.
+- In 2-1 two miners throw boulders down from the walls of the fort, and far away things stay hidden.
+- Crystal lizards run away, crows sit and take off as they should, and hits on enemies can be heard.
 
 ## New in version 0.1.2
 
