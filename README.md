@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.6, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.6.2, beta.</sub>
 
 </div>
 
@@ -76,6 +76,12 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.1.6.2
+
+- The launcher uses no graphics power any more while it is just open.
+- New button in the launcher: join our Discord.
+- Enemies killed by a dragon's fire give you their souls and drops.
 
 ## New in version 0.1.6
 
