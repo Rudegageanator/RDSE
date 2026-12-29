@@ -216,7 +216,7 @@ For a black screen, open the cog in the launcher and choose *Reset game settings
 <summary><b>Is the source code here?</b></summary>
 <br>
 
-No. This page is for the installer, its notes and your reports.
+Yes. The code of the game, the launcher and the converter is in the [source](source) folder. It holds only our own code, no game files. The server and the anti-cheat are left out on purpose.
 
 </details>
 
