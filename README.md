@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.6.3, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.1.6.4, beta.</sub>
 
 </div>
 
