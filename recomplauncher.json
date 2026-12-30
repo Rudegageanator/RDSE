@@ -1,0 +1,248 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "RDSE",
+  "repo": "Rudegageanator/RDSE",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your Demon's Souls game folder (PPSA01341, PPSA01342, PPSA01339 or PPSA01340)",
+      "help": "The decrypted folder of your own PS5 copy, with \"characters\", \"levels\" and \"scripts\" in it. Keep it where it is: the films play from there.",
+      "role": "game",
+      "formats": [
+        {
+          "type": "folder"
+        }
+      ],
+      "check": {
+        "file": "eboot.bin",
+        "ids": [
+          "PPSA01341",
+          "PPSA01342",
+          "PPSA01339",
+          "PPSA01340"
+        ]
+      }
+    }
+  ],
+  "start": {
+    "program": [
+      "Demons Souls in Unreal.exe"
+    ],
+    "opens": "game"
+  },
+  "prepare": {
+    "program": [
+      "Demons Souls in Unreal.exe"
+    ],
+    "args": [
+      "--prepare",
+      "--game={input:game}"
+    ],
+    "label": "Maps, characters and sound from your copy",
+    "done": [
+      "{install}/NexusUE/Content/Ds/Data/made_by.txt",
+      "{install}/NexusUE/Content/Clean/Things.dsr"
+    ]
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [
+        {
+          "path": "{install}/NexusUE/Saved/Config/Windows/GameUserSettings.ini"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "quality",
+      "label": "Quality Preset",
+      "help": "Sets all quality options at once. The setup picks one for your graphics card.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Highest (12 GB card)", "set": { "ScalabilityGroups/sg.ViewDistanceQuality": "3", "ScalabilityGroups/sg.ShadowQuality": "3", "ScalabilityGroups/sg.GlobalIlluminationQuality": "3", "ScalabilityGroups/sg.ReflectionQuality": "3", "ScalabilityGroups/sg.EffectsQuality": "3", "ScalabilityGroups/sg.PostProcessQuality": "3", "DsMenu/Textures": "3", "DsMenu/VolFog": "1", "DsMenu/AntiAlias": "3", "DsMenu/Render": "100", "DsMenu/RayTracing": "1" } },
+        { "label": "High (8 GB card)", "set": { "ScalabilityGroups/sg.ViewDistanceQuality": "3", "ScalabilityGroups/sg.ShadowQuality": "2", "ScalabilityGroups/sg.GlobalIlluminationQuality": "2", "ScalabilityGroups/sg.ReflectionQuality": "2", "ScalabilityGroups/sg.EffectsQuality": "3", "ScalabilityGroups/sg.PostProcessQuality": "3", "DsMenu/Textures": "2", "DsMenu/VolFog": "1", "DsMenu/AntiAlias": "3", "DsMenu/Render": "100", "DsMenu/RayTracing": "1" } },
+        { "label": "Medium (6 GB card)", "set": { "ScalabilityGroups/sg.ViewDistanceQuality": "2", "ScalabilityGroups/sg.ShadowQuality": "2", "ScalabilityGroups/sg.GlobalIlluminationQuality": "2", "ScalabilityGroups/sg.ReflectionQuality": "2", "ScalabilityGroups/sg.EffectsQuality": "2", "ScalabilityGroups/sg.PostProcessQuality": "2", "DsMenu/Textures": "1", "DsMenu/VolFog": "1", "DsMenu/AntiAlias": "3", "DsMenu/Render": "100", "DsMenu/RayTracing": "1" } },
+        { "label": "Low (4 GB card)", "set": { "ScalabilityGroups/sg.ViewDistanceQuality": "1", "ScalabilityGroups/sg.ShadowQuality": "1", "ScalabilityGroups/sg.GlobalIlluminationQuality": "1", "ScalabilityGroups/sg.ReflectionQuality": "1", "ScalabilityGroups/sg.EffectsQuality": "1", "ScalabilityGroups/sg.PostProcessQuality": "1", "DsMenu/Textures": "1", "DsMenu/VolFog": "1", "DsMenu/AntiAlias": "4", "DsMenu/UpscaleQuality": "1", "DsMenu/RayTracing": "0" } },
+        { "label": "Very Low", "set": { "ScalabilityGroups/sg.ViewDistanceQuality": "0", "ScalabilityGroups/sg.ShadowQuality": "0", "ScalabilityGroups/sg.GlobalIlluminationQuality": "0", "ScalabilityGroups/sg.ReflectionQuality": "0", "ScalabilityGroups/sg.EffectsQuality": "0", "ScalabilityGroups/sg.PostProcessQuality": "0", "DsMenu/Textures": "0", "DsMenu/VolFog": "0", "DsMenu/AntiAlias": "4", "DsMenu/UpscaleQuality": "3", "DsMenu/RayTracing": "0" } }
+      ],
+      "defaults": { "DsMenu/Textures": "3", "DsMenu/VolFog": "1", "DsMenu/AntiAlias": "3", "DsMenu/UpscaleQuality": "1", "DsMenu/Render": "100", "DsMenu/RayTracing": "1", "ScalabilityGroups/sg.ViewDistanceQuality": "3", "ScalabilityGroups/sg.ShadowQuality": "3", "ScalabilityGroups/sg.GlobalIlluminationQuality": "3", "ScalabilityGroups/sg.ReflectionQuality": "3", "ScalabilityGroups/sg.EffectsQuality": "3", "ScalabilityGroups/sg.PostProcessQuality": "3" }
+    },
+    {
+      "id": "textures",
+      "label": "Texture Resolution",
+      "help": "Lower it when your graphics card runs out of memory.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Full 4K (Highest)", "set": { "DsMenu/Textures": "3" } },
+        { "label": "High", "set": { "DsMenu/Textures": "2" } },
+        { "label": "Medium", "set": { "DsMenu/Textures": "1" } },
+        { "label": "Low", "set": { "DsMenu/Textures": "0" } }
+      ],
+      "defaults": { "DsMenu/Textures": "3" }
+    },
+    {
+      "id": "raytracing",
+      "label": "Ray Tracing",
+      "help": "Only for cards that support it.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Off", "set": { "DsMenu/RayTracing": "0" } },
+        { "label": "On", "set": { "DsMenu/RayTracing": "1" } }
+      ],
+      "defaults": { "DsMenu/RayTracing": "1" }
+    },
+    {
+      "id": "fog",
+      "label": "Volumetric Fog",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Off", "set": { "DsMenu/VolFog": "0" } },
+        { "label": "On", "set": { "DsMenu/VolFog": "1" } }
+      ],
+      "defaults": { "DsMenu/VolFog": "1" }
+    },
+    {
+      "id": "antialias",
+      "label": "Anti-Aliasing / Upscaling",
+      "help": "AMD FSR works on any card and makes the game faster.",
+      "group": "Graphics",
+      "choices": [
+        { "label": "Off", "set": { "DsMenu/AntiAlias": "0" } },
+        { "label": "FXAA", "set": { "DsMenu/AntiAlias": "1" } },
+        { "label": "TAA", "set": { "DsMenu/AntiAlias": "2" } },
+        { "label": "TSR", "set": { "DsMenu/AntiAlias": "3" } },
+        { "label": "AMD FSR", "set": { "DsMenu/AntiAlias": "4" } }
+      ],
+      "defaults": { "DsMenu/AntiAlias": "3" }
+    },
+    {
+      "id": "upscale",
+      "label": "Upscaling Quality",
+      "help": "For AMD FSR: a faster step looks softer.",
+      "group": "Graphics",
+      "when": { "DsMenu/AntiAlias": "4" },
+      "choices": [
+        { "label": "Native", "set": { "DsMenu/UpscaleQuality": "0" } },
+        { "label": "Quality", "set": { "DsMenu/UpscaleQuality": "1" } },
+        { "label": "Balanced", "set": { "DsMenu/UpscaleQuality": "2" } },
+        { "label": "Performance", "set": { "DsMenu/UpscaleQuality": "3" } },
+        { "label": "Ultra Performance", "set": { "DsMenu/UpscaleQuality": "4" } }
+      ],
+      "defaults": { "DsMenu/UpscaleQuality": "1" }
+    },
+    {
+      "id": "window",
+      "label": "Window Mode",
+      "group": "Display",
+      "choices": [
+        { "label": "Fullscreen", "set": { "FullscreenMode": "0", "LastConfirmedFullscreenMode": "0", "PreferredFullscreenMode": "0" } },
+        { "label": "Borderless", "set": { "FullscreenMode": "1", "LastConfirmedFullscreenMode": "1", "PreferredFullscreenMode": "1" } },
+        { "label": "Window", "set": { "FullscreenMode": "2", "LastConfirmedFullscreenMode": "2", "PreferredFullscreenMode": "2" } }
+      ],
+      "defaults": { "FullscreenMode": "1", "LastConfirmedFullscreenMode": "1", "PreferredFullscreenMode": "1" }
+    },
+    {
+      "id": "vsync",
+      "label": "V-Sync",
+      "help": "Stops tearing.",
+      "group": "Display",
+      "choices": [
+        { "label": "Off", "set": { "bUseVSync": "False" } },
+        { "label": "On", "set": { "bUseVSync": "True" } }
+      ],
+      "defaults": { "bUseVSync": "False" }
+    },
+    {
+      "id": "fpslimit",
+      "label": "Frame Rate Limit",
+      "group": "Display",
+      "choices": [
+        { "label": "Off", "set": { "FrameRateLimit": "0.000000" } },
+        { "label": "30 fps", "set": { "FrameRateLimit": "30.000000" } },
+        { "label": "60 fps", "set": { "FrameRateLimit": "60.000000" } },
+        { "label": "90 fps", "set": { "FrameRateLimit": "90.000000" } },
+        { "label": "120 fps", "set": { "FrameRateLimit": "120.000000" } },
+        { "label": "150 fps", "set": { "FrameRateLimit": "150.000000" } },
+        { "label": "180 fps", "set": { "FrameRateLimit": "180.000000" } },
+        { "label": "210 fps", "set": { "FrameRateLimit": "210.000000" } },
+        { "label": "240 fps", "set": { "FrameRateLimit": "240.000000" } }
+      ],
+      "defaults": { "FrameRateLimit": "0.000000" }
+    },
+    {
+      "id": "showfps",
+      "label": "Show FPS",
+      "group": "Display",
+      "choices": [
+        { "label": "Off", "set": { "DsMenu/ShowFps": "0" } },
+        { "label": "On", "set": { "DsMenu/ShowFps": "1" } }
+      ],
+      "defaults": { "DsMenu/ShowFps": "0" }
+    },
+    {
+      "id": "fov",
+      "label": "Field of View",
+      "help": "Degrees added to the original's view.",
+      "group": "Display",
+      "slider": {
+        "key": "DsMenu/Fov",
+        "min": -10,
+        "max": 30,
+        "step": 2,
+        "format": "%d"
+      },
+      "defaults": { "DsMenu/Fov": "0" }
+    },
+    {
+      "id": "blur",
+      "label": "Motion Blur",
+      "group": "Display",
+      "slider": {
+        "key": "DsMenu/MotionBlur",
+        "min": 0,
+        "max": 100,
+        "step": 10,
+        "format": "%d"
+      },
+      "defaults": { "DsMenu/MotionBlur": "50" }
+    }
+  ],
+  "saves": [
+    "{install}/NexusUE/Saved/ds_progress*.json"
+  ],
+  "folders": {
+    "saves": [
+      {
+        "path": "{install}/NexusUE/Saved"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "saves",
+      "label": "Open Saves Folder",
+      "open": "saves"
+    }
+  ],
+  "exit_codes": {
+    "20": "The game files are not made yet. Use Easy Setup on the game's page and choose your copy."
+  },
+  "system": {
+    "windows": {
+      "version": "10",
+      "graphics": {
+        "d3d12": "12_0"
+      }
+    },
+    "minimum": {
+      "os": "Windows 10 or 11",
+      "gpu": "DirectX 12, NVIDIA or AMD",
+      "storage": "100 GB for the first build, about 60 GB afterwards"
+    },
+    "notes": "Graphics memory for each quality: 12 GB for Highest, 8 GB for High, 6 GB for Medium, 4 GB for Low, less than 4 GB for Very Low."
+  }
+}
