@@ -27,13 +27,13 @@
   ],
   "start": {
     "program": [
-      "Demons Souls in Unreal.exe"
+      "RDSE.exe"
     ],
-    "opens": "game"
+    "opens": "launcher"
   },
   "prepare": {
     "program": [
-      "Demons Souls in Unreal.exe"
+      "RDSE.exe"
     ],
     "args": [
       "--prepare",
@@ -228,9 +228,6 @@
       "open": "saves"
     }
   ],
-  "exit_codes": {
-    "20": "The game files are not made yet. Use Easy Setup on the game's page and choose your copy."
-  },
   "system": {
     "windows": {
       "version": "10",
