@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.1.6.5, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.2.0, beta.</sub>
 
 </div>
 
@@ -80,6 +80,15 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.2.0
+
+- Every spell, miracle, weapon effect and boss effect was measured again on the original: sparks, flames, smoke and souls now fly the way they do on the PS5.
+- Souls are soft and flowing: arriving in a world, using an archstone, Evacuate and dying.
+- Damage numbers appear under the enemies' health bars.
+- Fallen enemies go limp, and dropped items stay with the body they came from.
+- The invisible Maneater and centipede men of 3-2 are back, and enemies carry their weapons.
+- New in the launcher: Rebuild launcher, for when the launcher itself is damaged or out of date.
 
 ## New in version 0.1.6.3
 
