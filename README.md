@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.2.0, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.2.1, beta.</sub>
 
 </div>
 
@@ -80,6 +80,13 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.2.1
+
+- All bosses were compared with the original and 48 faults were repaired, for example the Adjudicator, the Dragon God, the Fool's Idol, the Maneaters and the Storm King.
+- The real King Allant can be fought below the Nexus.
+- With the same password, any two levels can play together, and dragons are shown to every player in the world.
+- The launcher checks that every important game file was made, and repairs what is missing.
 
 ## New in version 0.2.0
 
