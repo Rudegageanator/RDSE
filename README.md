@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.2.2B, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.3.0, beta.</sub>
 
 </div>
 
@@ -80,6 +80,19 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.3.0
+
+*The World Made Whole*
+
+- The whole game was compared with the original, and what was missing is in now: wear and repair, 20 gestures, photo mode, precise aiming with the bow and much more.
+- Hundreds of sounds of the worlds, music in nine boss films, and sounds from the PS5 controller's own speaker.
+- Import a save of the original game or of Regaliant as a new character.
+- When you beat a boss, its archstone is your new starting point, and the Nexial Agent takes you from any archstone to the other worlds.
+- 582 enemies stand, sit or hang where and how the original has them, and enemies who eat grass get their health back.
+- Several characters in the game itself, a toolbelt with four more slots, separate volumes and colours for colour-blind players.
+- RecompLauncher players collect achievements on their profile.
+- Press *Rebuild* once after this update. Everybody needs this version to play online.
 
 ## New in version 0.2.2B
 

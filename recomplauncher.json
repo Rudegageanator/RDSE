@@ -258,5 +258,42 @@
       "storage": "100 GB for the first build, about 60 GB afterwards"
     },
     "notes": "Graphics memory for each quality: 12 GB for Highest, 8 GB for High, 6 GB for Medium, 4 GB for Low, less than 4 GB for Very Low."
-  }
+  },
+  "achievements": [
+    {"id": 1, "title": "Behind the Shields", "description": "Defeat the Phalanx", "points": 5, "type": "progression", "event": "boss_phalanx", "icon": "shield"},
+    {"id": 2, "title": "Down Comes the Giant", "description": "Defeat the Tower Knight", "points": 10, "type": "progression", "event": "boss_tower_knight", "icon": "castle"},
+    {"id": 3, "title": "Past the Long Blade", "description": "Defeat Penetrator", "points": 10, "type": "progression", "event": "boss_penetrator", "icon": "sword"},
+    {"id": 4, "title": "An Empty Throne", "description": "Defeat the False King", "points": 25, "type": "progression", "event": "boss_false_king", "icon": "crown:purple"},
+    {"id": 5, "title": "Webs on Fire", "description": "Defeat the Armor Spider", "points": 5, "type": "progression", "event": "boss_armor_spider", "icon": "bug"},
+    {"id": 6, "title": "Hotter Than the Forge", "description": "Defeat Flamelurker", "points": 10, "type": "progression", "event": "boss_flamelurker", "icon": "flame:orange"},
+    {"id": 7, "title": "Both Spears Fired", "description": "Defeat the Dragon God", "points": 25, "type": "progression", "event": "boss_dragon_god", "icon": "target:red"},
+    {"id": 8, "title": "Nobody Left to Worship", "description": "Defeat the Fool's Idol", "points": 5, "type": "progression", "event": "boss_fools_idol", "icon": "sparkles"},
+    {"id": 9, "title": "Two on a Narrow Bridge", "description": "Defeat the Maneaters", "points": 10, "type": "progression", "event": "boss_maneater", "icon": "swords:red"},
+    {"id": 10, "title": "Under the Yellow Robe", "description": "Defeat the Old Monk", "points": 25, "type": "progression", "event": "boss_old_monk", "icon": "ghost:gold"},
+    {"id": 11, "title": "The Bird Falls Silent", "description": "Defeat the Adjudicator", "points": 5, "type": "progression", "event": "boss_adjudicator", "icon": "skull"},
+    {"id": 12, "title": "He Never Saw You", "description": "Defeat the Old Hero", "points": 10, "type": "progression", "event": "boss_old_hero", "icon": "secret"},
+    {"id": 13, "title": "Clear Skies", "description": "Defeat the Storm King", "points": 25, "type": "progression", "event": "boss_storm_king", "icon": "bolt:cyan"},
+    {"id": 14, "title": "Pulled Apart", "description": "Defeat the Leechmonger", "points": 5, "type": "progression", "event": "boss_leechmonger", "icon": "bug:green"},
+    {"id": 15, "title": "Cleaned Up", "description": "Defeat the Dirty Colossus", "points": 10, "type": "progression", "event": "boss_dirty_colossus", "icon": "leaf"},
+    {"id": 16, "title": "Quiet in the Swamp", "description": "Defeat Maiden Astraea", "points": 25, "type": "progression", "event": "boss_maiden_astraea", "icon": "heart:purple"},
+    {"id": 19, "title": "Leave the Archers Be", "description": "Every archer on the walls is still alive when the Tower Knight falls", "points": 25, "type": "missable", "event": "feat_archers_spared", "icon": "target:green"},
+    {"id": 20, "title": "Two Against One", "description": "Have Biorr beside you when Penetrator goes down", "points": 10, "type": "missable", "event": "feat_biorr_helps", "icon": "together"},
+    {"id": 21, "title": "No Blade Needed", "description": "Wear the Hands of God when the Dragon God goes down", "points": 25, "type": "missable", "event": "feat_dragon_god_fists", "icon": "award:orange"},
+    {"id": 22, "title": "Through the Arrow Rain", "description": "In Latria, cross the long walkway while the arrow machine is still shooting", "points": 25, "type": "missable", "event": "feat_arrow_walkway", "icon": "fast"},
+    {"id": 23, "title": "Only the Real One", "description": "Beat the Fool's Idol and never strike one of her copies", "points": 25, "type": "missable", "event": "feat_idol_no_copies", "icon": "ghost"},
+    {"id": 24, "title": "Still on Its Feet", "description": "Beat the Adjudicator while it stays on its feet the whole fight", "points": 25, "type": "missable", "event": "feat_adjudicator_stands", "icon": "mountain"},
+    {"id": 25, "title": "The Knight Lives", "description": "Leave Garl Vinland alive and still end the fight with Maiden Astraea", "points": 25, "type": "missable", "event": "feat_garl_spared", "icon": "shield:purple"},
+    {"id": 26, "title": "A New Servant", "description": "At the very end, turn against the Maiden in Black and side with the Old One", "points": 50, "type": "missable", "event": "ending_old_one", "icon": "moon:purple"},
+    {"id": 27, "title": "A Free Mind", "description": "Free Sage Freke", "points": 10, "type": "missable", "event": "rescue_freke", "icon": "unlock:blue"},
+    {"id": 28, "title": "Back to the Light", "description": "Free Saint Urbain", "points": 10, "type": "missable", "event": "rescue_urbain", "icon": "unlock:gold"},
+    {"id": 29, "title": "A Father's Sword", "description": "Give up the sword Makoto and let Satsuki have it", "points": 25, "type": "missable", "event": "makoto_to_satsuki", "icon": "sword:red"},
+    {"id": 30, "title": "Fuel for the Forge", "description": "Let Ed, the smith in Stonefang, have the Searing Demon Soul", "points": 10, "type": "missable", "event": "searing_soul_to_ed", "icon": "build:orange"},
+    {"id": 31, "title": "Lost in the Mud", "description": "Find the spear Istarelle in the Valley of Defilement. The ladder to it is only there while the tendency of that world is white", "points": 25, "type": "missable", "event": "found_istarelle", "icon": "gem"},
+    {"id": 32, "title": "Out of the Tower", "description": "Get Yuria the witch out of the tower in Boletaria", "points": 10, "type": "missable", "event": "rescue_yuria", "icon": "unlock:purple"},
+    {"id": 33, "title": "Two Swords, One Blade", "description": "Have the Northern Regalia forged from its two swords and the soul of the False King", "points": 50, "type": "missable", "event": "northern_regalia", "icon": "swords:gold"},
+    {"id": 34, "title": "Spellbook Complete", "description": "Learn all 22 spells with one character, over several playthroughs if needed", "points": 50, "type": "missable", "event": "all_spells", "icon": "magic"},
+    {"id": 35, "title": "Every Prayer Answered", "description": "Learn all 12 miracles with one character, over several playthroughs if needed", "points": 50, "type": "missable", "event": "all_miracles", "icon": "sun"},
+    {"id": 36, "title": "Not Enough Fingers", "description": "Get 30 different rings with one character, over several playthroughs if needed", "points": 50, "type": "missable", "event": "all_rings", "icon": "gem:gold"},
+    {"id": 37, "title": "The Fog Is Gone", "description": "Finish the game with either ending", "points": 50, "type": "win", "event": "finished_game", "icon": "flag:gold"}
+  ]
 }
