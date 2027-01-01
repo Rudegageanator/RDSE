@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.2.2, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.2.2B, beta.</sub>
 
 </div>
 
@@ -81,8 +81,10 @@ The installer chooses for you. You can change it at any time in the game, under 
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
 
-## New in version 0.2.2
+## New in version 0.2.2B
 
+- All 37 trophies of the original can be earned, and your save counts: every trophy it can prove is yours.
+- Items can be dropped, and the crow in 4-1 trades with you.
 - NVIDIA DLSS Super Resolution and DLAA for GeForce RTX cards, and NVIDIA Frame Generation: 2x on RTX 40, up to 6x on RTX 50 cards.
 - AMD FSR and its Frame Generation stay as they are for all other cards.
 - At the first start the game measures your graphics card and picks settings that run smoothly on it.
