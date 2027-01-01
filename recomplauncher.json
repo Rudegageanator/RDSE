@@ -108,14 +108,15 @@
     {
       "id": "antialias",
       "label": "Anti-Aliasing / Upscaling",
-      "help": "AMD FSR works on any card and makes the game faster.",
+      "help": "AMD FSR works on any card and makes the game faster. NVIDIA DLSS does the same on GeForce RTX cards.",
       "group": "Graphics",
       "choices": [
         { "label": "Off", "set": { "DsMenu/AntiAlias": "0" } },
         { "label": "FXAA", "set": { "DsMenu/AntiAlias": "1" } },
         { "label": "TAA", "set": { "DsMenu/AntiAlias": "2" } },
         { "label": "TSR", "set": { "DsMenu/AntiAlias": "3" } },
-        { "label": "AMD FSR", "set": { "DsMenu/AntiAlias": "4" } }
+        { "label": "AMD FSR", "set": { "DsMenu/AntiAlias": "4" } },
+        { "label": "NVIDIA DLSS (RTX cards)", "set": { "DsMenu/AntiAlias": "5" } }
       ],
       "defaults": { "DsMenu/AntiAlias": "3" }
     },
@@ -133,6 +134,22 @@
         { "label": "Ultra Performance", "set": { "DsMenu/UpscaleQuality": "4" } }
       ],
       "defaults": { "DsMenu/UpscaleQuality": "1" }
+    },
+    {
+      "id": "dlss",
+      "label": "DLSS Quality",
+      "help": "For NVIDIA DLSS: Auto picks the step for your screen resolution.",
+      "group": "Graphics",
+      "when": { "DsMenu/AntiAlias": "5" },
+      "choices": [
+        { "label": "Auto", "set": { "DsMenu/DlssQuality": "0" } },
+        { "label": "Quality", "set": { "DsMenu/DlssQuality": "1" } },
+        { "label": "Balanced", "set": { "DsMenu/DlssQuality": "2" } },
+        { "label": "Performance", "set": { "DsMenu/DlssQuality": "3" } },
+        { "label": "Ultra Performance", "set": { "DsMenu/DlssQuality": "4" } },
+        { "label": "DLAA (best picture, not faster)", "set": { "DsMenu/DlssQuality": "5" } }
+      ],
+      "defaults": { "DsMenu/DlssQuality": "0" }
     },
     {
       "id": "window",

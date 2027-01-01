@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.2.1, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.2.2, beta.</sub>
 
 </div>
 
@@ -76,10 +76,17 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Highest** | 12 GB | Everything on, with ray tracing |
 | **High** | 8 GB | Lighter shadows and textures |
 | **Medium** | 6 GB | Lighter effects as well |
-| **Low** | 4 GB | No ray tracing, drawn smaller and sharpened with AMD FSR |
+| **Low** | 4 GB | No ray tracing, drawn smaller and sharpened with NVIDIA DLSS or AMD FSR |
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.2.2
+
+- NVIDIA DLSS Super Resolution and DLAA for GeForce RTX cards, and NVIDIA Frame Generation: 2x on RTX 40, up to 6x on RTX 50 cards.
+- AMD FSR and its Frame Generation stay as they are for all other cards.
+- At the first start the game measures your graphics card and picks settings that run smoothly on it.
+- A smaller screen resolution in full screen fills the whole screen, without black borders.
 
 ## New in version 0.2.1
 
@@ -221,7 +228,7 @@ From your own legitimate copy. We cannot send you game files and we cannot tell 
 <summary><b>The game is too slow. What can I do?</b></summary>
 <br>
 
-Choose a lower Quality Preset, turn on AMD FSR, or turn ray tracing off. All three are in the game under *Settings > Graphics*.
+Choose a lower Quality Preset, turn on NVIDIA DLSS (RTX cards) or AMD FSR (any card), or turn ray tracing off. All three are in the game under *Settings > Graphics*.
 
 </details>
 
@@ -252,5 +259,5 @@ The quickest way is *Report a bug* in the launcher, because it adds the game log
 
 <br>
 
-<sub>© 2026 Rude Engines, a fan project. Demon's Souls and PlayStation are trademarks of Sony Interactive Entertainment. Unreal and Unreal Engine are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. We are not connected to or approved by Sony, Bluepoint Games, FromSoftware or Epic Games.</sub>
+<sub>© 2026 Rude Engines, a fan project. Demon's Souls and PlayStation are trademarks of Sony Interactive Entertainment. Unreal and Unreal Engine are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. NVIDIA, GeForce RTX and NVIDIA DLSS are trademarks and/or registered trademarks of NVIDIA Corporation in the U.S. and other countries. AMD and FidelityFX are trademarks of Advanced Micro Devices, Inc. We are not connected to or approved by Sony, Bluepoint Games, FromSoftware or Epic Games. NVIDIA and AMD do not sponsor or endorse this project.</sub>
 </div>
