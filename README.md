@@ -9,7 +9,7 @@
 
 **Play your own copy of Demon's Souls on your PC.**<br>
 RDSE installs our engine, builds the game from your own PS5 files and keeps everything up to date.<br>
-<sub>Free. A fan project by Rude Engines. Version 0.3.0, beta.</sub>
+<sub>Free. A fan project by Rude Engines. Version 0.3.1, beta.</sub>
 
 </div>
 
@@ -80,6 +80,13 @@ The installer chooses for you. You can change it at any time in the game, under 
 | **Very Low** | less than 4 GB | The lightest of everything, for the weakest PCs |
 
 <div align="center"><img src="assets/speed.svg" width="80%" alt="Typical fps on an RTX 5070 with the highest settings"></div>
+
+## New in version 0.3.1
+
+- The plank bridge in 2-1 falls when you walk on it, as in the original.
+- The bells of the Mind Flayers stop on time, and cries of pain can be heard again.
+- Frame Generation is only offered on cards that can run it, and Show FPS counts its pictures, NVIDIA or AMD.
+- Press *Rebuild* once after this update. With version 0.3.0 it takes only a minute or two.
 
 ## New in version 0.3.0
 
